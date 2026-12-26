@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "coordshud",
+  "version": "${version}",
+  "name": "Coords HUD",
+  "description": "A movable, customizable coordinates HUD.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.coordshud.CoordsHudMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
